@@ -15,7 +15,7 @@
 ### 🎙️ 1. AI Voice Auto-Pilot (Smart Debt Recovery)
 The crown jewel of KLink. Recovering pending dues (Khata) is socially awkward and time-consuming for shopkeepers.
 - **Autonomous AI Agent:** Sync overdue Khatas with one click. The AI agent automatically orchestrates a multi-tier recovery pipeline.
-- **Smart WhatsApp Reminders:** Sends polite, localized reminders with deep-linked UPI payments.
+- **Smart WhatsApp Reminders:** Sends polite and localized reminders with deep-linked UPI payments.
 - **Live AI Phone Calls:** If dues remain unpaid, our GPT-4o-mini powered voice agent actually **calls the customer**. It engages in a multi-turn, natural conversation, negotiates extensions, records payment promises, and handles disputes—just like a real Indian shopkeeper.
 - **Instant Khata Sync:** When a customer pays, the ledger is automatically updated via the backend webhook.
 
